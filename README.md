@@ -5,6 +5,3 @@
 [book](https://joylylbug.atabook.org/) . [strawpage in progress]
 
 <img width="200" height="400" alt="HNy48rIakAA9p18" src="HNy48rIakAA9p18.png" />
-
-<details><summary> 🍀 main interests </summary>ohohoh this isnt finished go away
-</details>
